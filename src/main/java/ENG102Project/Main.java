@@ -27,7 +27,7 @@ public class Main {
 
         SAXParserFactory spf = SAXParserFactory.newInstance();
         try (InputStream dungeon = Main.class.getResourceAsStream(
-                "/myTextGame/dungeons/" + fileName)) {
+                "/ENG102Project/dungeons/" + fileName)) {
             if (dungeon == null) {
                 throw new IllegalArgumentException("Dungeon resource not found: " + fileName);
             }
