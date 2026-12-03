@@ -1,0 +1,25 @@
+<xml version="1.0" encoding="UTF-8">
+    <!--
+        SO! This is a test file to see if there was some way to make the player
+        Go thru one door, end up in a room and once in the room, the door no
+        longer exists
+
+        To do this, you need to make the disappearing door in both rooms, THEN
+        override the door in the destination room by making another door in
+        same direction AFTER the door you arrive through, essentially deleting
+        the 1st door in the new room, while the door still recognizes its being
+        in both the 1st and 2nd rooms. The 3rd room here acts as a destination to
+        go through the door that the 1st door was overwritten by
+    -->
+    <room name="Start Room" description="123">
+        <door direction="north" other_room="2nd Room" name="1st Door" description="abc" locked="false"/>
+        <player name="oob" description="The one who's trying to escape"/>
+    </room>
+    <room name="2nd Room" description="123">
+        <door direction="south" other_room="Start Room" name="1st Door" description="abc" locked="false"/>
+        <door direction="south" other_room="3rd Room" name="2nd Door" description="abc" locked="false"/>
+    </room>
+    <room name="3rd Room" description="123">
+        <door direction="north" other_room="2nd Room" name="2nd Door" description="abc" locked="false"/>
+    </room>
+</xml>

@@ -1,0 +1,524 @@
+<xml version="1.0" encoding="UTF-8">
+        <!--  Dungeon Lower Level  -->
+        <room name="Thief's Cell" description="the place that thieves are thrown to await trial or cannibalism">
+            <door name="Thief's Cell Door" direction="north" other_room="Dungeon Antechamber" locked="true"/>
+            <item name="Chained Skeleton" description="the remains of some long-forgotten thief, still shackled to the wall, with one bony hand curled tightly around something." weight="40" carryable="false" hidden="false">
+                <key name="Debtor's Cell Key" description="A small iron key, brittle with rust." door="Debtor's Cell Door" weight="0" carryable="true" hidden="true"/>
+            </item>
+            <item name="Rotten Straw" description="a damp heap of straw that smells of mildew and despair." weight="5" carryable="false" hidden="false"/>
+            <item name="Tin Cup" description="a dented tin cup, bone dry." weight="1" carryable="true" hidden="false"/>
+        </room>
+        <room name="Debtor's Cell" description="the place that those in debt to the master stay until the debt is repaid">
+            <door name="Debtor's Cell Door" direction="west" other_room="Dungeon Antechamber" locked="true"/>
+            <item name="Debt Ledger" description="a thick, water-stained ledger listing everyone who owes the master a coin. The binding is suspiciously bulky." weight="3" carryable="true" hidden="false">
+                <key name="Questioning Room Key" description="A dark iron key stamped with a tiny pair of crossed chains." door="Questioning Room Door" weight="0" carryable="true" hidden="true"/>
+            </item>
+            <item name="Scratched Table" description="a rickety table covered in tally marks, one for every day of captivity." weight="30" carryable="false" hidden="false"/>
+            <item name="Candle Stub" description="a half-melted candle stub, still good for a little light." weight="1" carryable="true" hidden="false"/>
+        </room>
+        <room name="Cell" description="tiny, dank cell in the corner of the dungeon's lower level">
+            <door name="Cell Door" direction="south" other_room="Dungeon Antechamber" locked="false"/>
+            <player name="MJ" description="a prisoner with a plan, a stubborn streak, and nothing left to lose."/>
+            <item name="Straw Pallet" description="a thin, lumpy pallet that passes for a bed." weight="8" carryable="false" hidden="false"/>
+            <item name="Water Bucket" description="a wooden bucket holding a thin skin of stale water." weight="5" carryable="true" hidden="false"/>
+            <item name="Loose Stone" description="a stone in the wall that wiggles when pressed. Someone has scratched tally marks around it." weight="20" carryable="false" hidden="false">
+                <key name="Thief's Cell Key" description="A crooked iron key, scratched with the initials of a long-gone prisoner." door="Thief's Cell Door" weight="0" carryable="true" hidden="true"/>
+            </item>
+        </room>
+        <room name="Dungeon Antechamber" description="dark, damp area in the dungeon's lower level with cells surrounding it">
+            <door name="Cell Door" direction="north" other_room="Cell" locked="false"/>
+            <door name="Debtor's Cell Door" direction="east" other_room="Debtor's Cell" locked="true"/>
+            <door name="Thief's Cell Door" direction="south" other_room="Thief's Cell" locked="true"/>
+            <door name="Lower Dungeon Stairway Door" direction="west" other_room="Lower Dungeon Stairway" locked="false"/>
+            <guard name="Sasha" description="a guard slumped on a stool between the cell doors, snoring softly with their chin on their chest." sleeping="true"/>
+            <item name="Guard's Stool" description="a battered three-legged stool, still warm from the sleeping guard." weight="10" carryable="false" hidden="false"/>
+            <item name="Rusty Lantern" description="a small tin lantern with a stubby, flickering candle." weight="3" carryable="true" hidden="false"/>
+            <item name="Cell Roster Board" description="a slate board listing the cells and their occupants in smudged chalk." weight="25" carryable="false" hidden="false"/>
+        </room>
+        <room name="Lower Dungeon Stairway" description="low-ceiling stone and dirt steps down into the dungeon's lower level">
+            <door name="Lower Dungeon Stairway Door" direction="east" other_room="Dungeon Antechamber" locked="false"/>
+            <door name="Lower Dungeon Level Door" direction="south" other_room="Dungeon Landing" locked="false"/>
+            <item name="Smoking Torch" description="a torch sputtering in an iron bracket, painting the dirt steps in orange light." weight="2" carryable="true" hidden="false"/>
+            <item name="Pile of Rubble" description="a heap of loose stone from a crumbling section of wall." weight="200" carryable="false" hidden="false"/>
+        </room>
+        <!--  Dungeon Level  -->
+        <room name="Dungeon Landing" description="a sparse area where guards hang about">
+            <door name="Lower Dungeon Level Door" direction="north" other_room="Lower Dungeon Stairway" locked="false"/>
+            <door name="Dungeon Stairwell Door" direction="south" other_room="Dungeon Stairwell" locked="true"/>
+            <door name="Dungeon Hallway Door" direction="east" other_room="Dungeon Hallway" locked="false"/>
+            <guard name="Marcus" description="a guard perched on a crate, rolling a pair of dice between bored fingers." sleeping="false"/>
+            <guard name="Tatum" description="a guard curled up against the wall under a thin blanket, fast asleep." sleeping="true"/>
+            <item name="Guard Table" description="a battered table scarred by knife marks and spilled ale." weight="50" carryable="false" hidden="false"/>
+            <item name="Pair of Dice" description="two worn bone dice, slightly lopsided." weight="1" carryable="true" hidden="false"/>
+            <item name="Water Barrel" description="a barrel of drinking water with a tin ladle hanging from the rim." weight="200" carryable="false" hidden="false"/>
+        </room>
+        <room name="Dungeon Hallway" description="a passageway in the dungeon level">
+            <door name="Dungeon Hallway Door" direction="west" other_room="Dungeon Landing" locked="false"/>
+            <door name="Armory Door" direction="north" other_room="Armory" locked="true"/>
+            <door name="Questioning Room Door" direction="south" other_room="Questioning Room" locked="true"/>
+            <guard name="Imogen" description="a guard pacing the length of the hallway, boots echoing on the flagstones." sleeping="false"/>
+            <item name="Torch Sconce" description="an iron bracket holding a smoky torch." weight="10" carryable="false" hidden="false"/>
+            <item name="Dusty Bench" description="a long wooden bench where prisoners wait their turn." weight="40" carryable="false" hidden="false"/>
+            <item name="Bucket of Sand" description="a bucket of sand kept handy for dousing fires." weight="15" carryable="true" hidden="false"/>
+        </room>
+        <room name="Armory" description="a room with many, many weapons">
+            <door name="Armory Door" direction="south" other_room="Dungeon Hallway" locked="true"/>
+            <item name="Weapon Rack" description="a tall rack bristling with spears, halberds, and axes." weight="150" carryable="false" hidden="false"/>
+            <item name="Steel Sword" description="a well-balanced steel sword with a plain leather grip." weight="8" carryable="true" hidden="false"/>
+            <item name="Round Shield" description="a sturdy wooden shield banded in iron." weight="6" carryable="true" hidden="false"/>
+            <item name="Crossbow" description="a heavy crossbow, already cranked and loaded." weight="7" carryable="true" hidden="false"/>
+            <item name="Chainmail Hauberk" description="a shirt of interlocking steel rings that jingles when moved." weight="25" carryable="true" hidden="false"/>
+            <item name="Whetstone" description="a smooth grey whetstone worn into a shallow curve." weight="1" carryable="true" hidden="false"/>
+        </room>
+        <room name="Questioning Room" description="a room you never want to be in">
+            <door name="Questioning Room Door" direction="north" other_room="Dungeon Hallway" locked="true"/>
+            <item name="Iron Chair" description="an iron chair bolted to the floor, its arms fitted with leather straps." weight="80" carryable="false" hidden="false"/>
+            <item name="Interrogator's Desk" description="a stern desk stained with ink and worse things." weight="90" carryable="false" hidden="false"/>
+            <item name="Interrogator's Notes" description="a smudged page of notes. The last line reads: 'Prisoner swears the master hides the front-door key inside the pillow of the royal bed. Verify.'" weight="1" carryable="true" hidden="false">
+                <key name="Dungeon Stairwell Door Key" description="A small brass key." door="Dungeon Stairwell Door" weight="0" carryable="true" hidden="true"/>
+            </item>
+            <item name="Thumbscrews" description="a pair of thumbscrews. You decide not to ask." weight="2" carryable="true" hidden="false"/>
+        </room>
+        <room name="Dungeon Stairwell" description="stone steps that descend to the lower level of the castle">
+            <door name="Dungeon Stairwell Door" direction="north" other_room="Dungeon Landing" locked="true"/>
+            <door name="Dungeon Levels Door" direction="west" other_room="Guard Room" locked="false"/>
+            <item name="Hanging Lantern" description="a lantern swinging from a hook above the stairs." weight="4" carryable="true" hidden="false"/>
+            <item name="Rope Handrail" description="a frayed rope threaded through iron rings along the wall." weight="5" carryable="false" hidden="false"/>
+        </room>
+        <!--  Main Level  -->
+        <room name="Guard Room" description="a cramped barracks office where the guards eat, gamble, and gossip">
+            <door name="Bunk Room Door" direction="south" other_room="Bunk Room" locked="false"/>
+            <door name="Dungeon Levels Door" direction="east" other_room="Dungeon Stairwell" locked="false"/>
+            <door name="Atrium Door" direction="west" other_room="Atrium" locked="false"/>
+            <door name="Lieutenant's Door" direction="north" other_room="Lieutenant's Quarters" locked="false"/>
+            <guard name="Dani" description="a guard staring out the window at the courtyard, hand resting on a sword hilt." sleeping="false"/>
+            <guard name="Hector" description="a guard mending a bootstrap by lantern light." sleeping="false"/>
+            <item name="Round Oak Table" description="a heavy table ringed with cup stains and carved initials." weight="120" carryable="false" hidden="false"/>
+            <item name="Playing Cards" description="a greasy deck of cards, one corner missing from the queen of hearts." weight="1" carryable="true" hidden="false"/>
+            <item name="Duty Roster Board" description="a board of tin tags showing who is on watch and who is supposedly asleep." weight="30" carryable="false" hidden="false"/>
+            <item name="Key Cabinet" description="a cabinet of numbered hooks, nearly all of them empty." weight="100" carryable="false" hidden="false"/>
+        </room>
+        <room name="Lieutenant's Quarters" description="a small, spotless room where the guard lieutenant sleeps and plans the duty rosters">
+            <door name="Lieutenant's Door" direction="south" other_room="Guard Room" locked="false"/>
+            <door name="Bunk Door" direction="east" other_room="Bunk Room" locked="false"/>
+            <guard name="Lieutenant Avery" description="the guard lieutenant, frowning over a stack of duty rosters." sleeping="false"/>
+            <item name="Lieutenant's Writing Desk" description="a tidy desk with a brass inkwell and a perfectly squared stack of paper." weight="80" carryable="false" hidden="false">
+                <item name="Pouch of Coins" description="a small leather pouch heavy with copper and a few silver pieces." weight="2" carryable="true" hidden="true"/>
+                <key name="Armory Door Key" description="A heavy iron key with swords etched on both sides." door="Armory Door" weight="0" carryable="true" hidden="true"/>
+            </item>
+            <item name="Narrow Cot" description="a narrow cot made up with military precision." weight="30" carryable="false" hidden="false"/>
+            <item name="Spare Guard Uniform" description="a spare guard uniform, neatly pressed and hung on a peg. It looks like it would fit almost anyone with a little tucking." weight="5" carryable="true" hidden="false"/>
+        </room>
+        <room name="Bunk Room" description="a crowded room of creaking bunks and mud-caked boots that smells of too many off-duty guards">
+            <door name="Bunk Door" direction="west" other_room="Lieutenant's Quarters" locked="false"/>
+            <door name="Bunk Room Door" direction="north" other_room="Guard Room" locked="false"/>
+            <guard name="Fenn" description="a guard sprawled across a bottom bunk, boots still on, snoring loudly." sleeping="true"/>
+            <guard name="Rosalind" description="a guard buried under a mountain of blankets, with only a tuft of hair showing." sleeping="true"/>
+            <item name="Guards' Bunk Beds" description="rows of creaking wooden bunks with thin straw mattresses." weight="300" carryable="false" hidden="false"/>
+            <item name="Footlocker" description="a scuffed footlocker at the foot of a bunk." weight="60" carryable="false" hidden="false">
+                <item name="Spare Boots" description="a pair of sturdy boots, a little too big." weight="4" carryable="true" hidden="true"/>
+            </item>
+            <item name="Boot Rack" description="a rack holding a dozen pairs of mud-caked boots." weight="20" carryable="false" hidden="false"/>
+        </room>
+        <room name="Atrium" description="a grand, high-ceilinged entrance hall with a marble floor, great front doors, and a bench for those waiting to be received">
+            <door name="Atrium Door" direction="east" other_room="Guard Room" locked="false"/>
+            <door name="Grand Staircase Door" direction="north" other_room="Grand Staircase" locked="false"/>
+            <door name="Banquet Hall Entrance" direction="west" other_room="Banquet Hall" locked="false"/>
+            <door name="Main Exit Door" direction="south" other_room="Exit" locked="true"/>
+            <guard name="Rory" description="a guard standing stiffly beside the great doors, eyes fixed straight ahead." sleeping="false"/>
+            <item name="Ceremonial Armor" description="a polished suit of armor standing guard beside the doors, visor down." weight="150" carryable="false" hidden="false"/>
+            <item name="Grand Mirror" description="a gilded mirror taller than a person, flecked with age." weight="60" carryable="false" hidden="false"/>
+            <item name="Marble Urn" description="a large urn of veined marble holding a bouquet of dried flowers." weight="40" carryable="true" hidden="false"/>
+            <item name="Bench" description="a long wooden structure for those waiting to be approved entrance to sit upon" weight="150" carryable="false" hidden="false">
+                <item name="Velvet Cushion" description="a plush crimson cushion placed on a marble bench" weight="5" carryable="true" hidden="true">
+                    <item name="Diamond Glass Cutter" description="a fine tool capable of scribing crystalline surfaces" weight="1" carryable="true" hidden="true"/>
+                </item>
+            </item>
+        </room>
+        <room name="Exit" description=" the world outside the castle walls: a gravel road, an open sky, and the smell of freedom">
+            <door name="Main Exit Door" direction="north" other_room="Atrium" locked="true"/>
+        </room>
+        <room name="Grand Staircase" description=" a sweeping staircase of dark carved wood, watched over by the founder's portrait, climbing to the upper floors">
+            <door name="Grand Staircase Door" direction="south" other_room="Atrium" locked="false"/>
+            <door name="Upper Floor Door" direction="west" other_room="Parlor" locked="false"/>
+            <door name="Upper Hall Door" direction="east" other_room="Upper Hall" locked="false"/>
+            <maid name="Pip" description="a servant buffing the banister until it gleams." cleaning="true"/>
+            <item name="Carved Banister" description="a banister carved with twining vines and the occasional grinning gargoyle." weight="100" carryable="false" hidden="false"/>
+            <item name="Founder's Portrait" description="a huge portrait of the castle's founder, whose painted eyes seem to follow you." weight="40" carryable="false" hidden="false"/>
+            <item name="Stair Runner" description="a long crimson carpet held in place by brass rods." weight="60" carryable="false" hidden="false"/>
+        </room>
+        <room name="Banquet Hall" description="a vast hall set for a feast, with a thirty-foot mahogany table, gilded mirrors, and paintings on every wall">
+            <door name="Banquet Hall Entrance" direction="east" other_room="Atrium" locked="false"/>
+            <door name="Passing Room Door" direction="west" other_room="Passing Room" locked="false"/>
+            <guard name="Ines" description="a guard strolling slowly along the gallery, pausing to admire the paintings when no one is looking." sleeping="false"/>
+            <maid name="Ash" description="a servant dusting the picture frames with a feather duster." cleaning="true"/>
+            <item name="Marble Bust" description="a stern marble bust of a long-dead noble with a very large nose." weight="40" carryable="true" hidden="false"/>
+            <item name="Landscape Painting" description="a sweeping painting of green hills under a stormy sky." weight="12" carryable="true" hidden="false"/>
+            <item name="Ornate Vase" description="a tall porcelain vase painted with blue dragons, a hairline crack winding up one side." weight="8" carryable="true" hidden="false"/>
+            <item name="Gold-Framed Mirror" description="a towering full-length wall mirror in an ornate gold frame" weight="150" carryable="false" hidden="false"/>
+            <item name="Mahogany Dining Table" description="a massive 30-foot polished mahogany table" weight="1200" carryable="false" hidden="false">
+                <item name="Golden Goblet" description="a heavy goblet encrusted with small rubies" weight="3" carryable="true" hidden="true">
+                    <item name="Rubies" description="several small-ish rubies, waiting to be discovered" weight="1" carryable="true" hidden="true"/>
+                </item>
+                <item name="Golden Plate" description="a heavy plate encrusted with a ring of rubies ... two are missing" weight="5" carryable="true" hidden="true"/>
+            </item>
+        </room>
+        <room name="Passing Room" description="a busy crossroads where servants and guards hurry between the banquet hall, the lobby, and the back stairs">
+            <door name="Servant Stairs Down Door" direction="south" other_room="Servant Stairs Down" locked="true"/>
+            <door name="Servant's Lobby Door" direction="west" other_room="Servant's Lobby" locked="false"/>
+            <door name="Servant Stairs Up Door" direction="north" other_room="Servant Stairs Up" locked="false"/>
+            <door name="Passing Room Door" direction="east" other_room="Banquet Hall" locked="false"/>
+            <maid name="Lou" description="a servant hurrying through with an armful of folded linens, barely glancing up." cleaning="true"/>
+            <maid name="Loretta" description="a servant waiting with a tray of cookies" cleaning="true"/>
+            <guard name="Jackie" description="a guard standing by the Passing Room Door" sleeping="false"/>
+            <item name="Message Board" description="a cork board covered in duty rotas, scribbled notes, and a half-finished joke." weight="20" carryable="false" hidden="false"/>
+            <item name="Linen Cart" description="a creaking cart stacked with folded linens." weight="60" carryable="false" hidden="false"/>
+        </room>
+        <room name="Servant's Lobby" description="a plain waiting area where the household staff gather beneath a board of little servant bells">
+            <door name="Housekeeper's Office Door" direction="south" other_room="Housekeeper's Office" locked="false"/>
+            <door name="Butler's Office Door" direction="north" other_room="Butler's Office" locked="false"/>
+            <door name="Servant's Lobby Door" direction="east" other_room="Passing Room" locked="false"/>
+            <maid name="Mabel" description="a servant polishing the bench by the bell board." cleaning="true"/>
+            <item name="Servants' Bell Board" description="a row of little brass bells on springs, each labeled with a room." weight="15" carryable="false" hidden="false"/>
+            <item name="Wooden Bench" description="a plain bench worn smooth by waiting servants." weight="40" carryable="false" hidden="false"/>
+        </room>
+        <room name="Housekeeper's Office" description="a tidy office that smells of lavender and starch, where every sheet and candle in the castle is counted">
+            <door name="Housekeeper's Office Door" direction="north" other_room="Servant's Lobby" locked="false"/>
+            <maid name="Reese" description="the head of housekeeping, checking the linen accounts with a sharp pencil." cleaning="true"/>
+            <maid name="Roger" description="a new employee relaying what he just heard about the children pranking their parents and hiding their keys at school!" cleaning="true"/>
+            <item name="Housekeeper's Desk" description="a desk with neat piles of accounts, sorted by color." weight="90" carryable="false" hidden="false">
+                <key name="Servant Stairs Down Key" description="A rusty key." door="Servant Stairs Down Door" weight="0" carryable="true" hidden="true"/>
+            </item>
+            <item name="Household Ledger" description="a heavy ledger recording every sheet, towel, and candle in the castle." weight="3" carryable="true" hidden="false">
+                <key name="Maid Bunk Quarters Door Key" description="A small tin key." door="Maid Bunk Quarters Door" weight="0" carryable="true" hidden="true"/>
+            </item>
+            <item name="Supply Cabinet" description="a tall cabinet of polish, brushes, and cleaning rags." weight="100" carryable="false" hidden="false">
+                <item name="Feather Duster" description="a fluffy feather duster with a tortoiseshell handle." weight="1" carryable="true" hidden="true"/>
+            </item>
+        </room>
+        <room name="Servant Stairs Down" description="a narrow winding stair worn smooth by generations of servants, leading down to the kitchens">
+            <door name="Servant Stairs Down Door" direction="north" other_room="Passing Room" locked="true"/>
+            <door name="Kitchen Door" direction="west" other_room="Kitchen" locked="false"/>
+            <item name="Oil Lantern" description="an oil lantern hanging from a hook, lighting the winding steps." weight="3" carryable="true" hidden="false"/>
+            <item name="Coil of Rope" description="a thick coil of hemp rope left on the bottom step." weight="4" carryable="true" hidden="false"/>
+        </room>
+        <room name="Butler's Office" description="an immaculate office where the household silver, keys, and accounts are guarded with great seriousness">
+            <door name="Butler's Office Door" direction="south" other_room="Servant's Lobby" locked="false"/>
+            <door name="Wine Vault Door" direction="north" other_room="Wine Vault" locked="true"/>
+            <door name="Butler's Stairs Door" direction="east" other_room="Servant Stairs Up" locked="false"/>
+            <maid name="Butler Morgan" description="the head of the household staff, polishing a silver candlestick with great care." cleaning="true"/>
+            <item name="Butler's Desk" description="an immaculate desk with a blotter, a bell, and not a single speck of dust." weight="90" carryable="false" hidden="false">
+                <item name="Silver Letter Opener" description="a slim, elegant letter opener with a tiny crest on the handle." weight="1" carryable="true" hidden="true"/>
+                <key name="Wine Vault Key" description="A polished brass key." door="Wine Vault Door" weight="0" carryable="true" hidden="true"/>
+                <key name="Man Servant's Quarters Key" description="A dinged up, dirty key." door="Man Servant Bunk Quarters Door" weight="0" carryable="true" hidden="true"/>
+            </item>
+            <item name="Silver Serving Tray" description="a heavy silver tray polished to a mirror shine." weight="3" carryable="true" hidden="false"/>
+        </room>
+        <room name="Wine Vault" description="a cool, dim vault lined with racks of dusty bottles and oak casks">
+            <door name="Wine Vault Door" direction="south" other_room="Butler's Office" locked="true"/>
+            <item name="Wine Rack" description="a tall rack holding dozens of dusty bottles lying on their sides." weight="200" carryable="false" hidden="false"/>
+            <item name="Bottle of Red Wine" description="a dark bottle sealed with red wax." weight="2" carryable="true" hidden="false"/>
+            <item name="Oak Cask" description="a large oak cask labeled with a vintage year in faded chalk." weight="300" carryable="false" hidden="false"/>
+            <item name="Dusty Vintage Bottle" description="a bottle so old the label has turned to lace." weight="2" carryable="true" hidden="true"/>
+            <item name="Encased Vintage Barrel" description="an ornate oak cask bound with gilded silver hoops" weight="500" carryable="false" hidden="false">
+                <item name="Gilded Wine Opener" description="an inlaid ivory and gold corkscrew" weight="1" carryable="true" hidden="true"/>
+            </item>
+            <item name="Crystal Decanter" description="a finely cut crystal vessel filled with spiced wine" weight="10" carryable="true" hidden="false"/>
+        </room>
+        <room name="Servant Stairs Up" description="a cramped back stair linking the servants' rooms on every upper floor">
+            <door name="Servant Stairs Up Door" direction="south" other_room="Passing Room" locked="false"/>
+            <door name="Butler's Stairs Door" direction="west" other_room="Butler's Office" locked="false"/>
+            <door name="Upper Floor Servant Door" direction="east" other_room="Servant Hall" locked="false"/>
+            <door name="Servant's Top Door" direction="south" other_room="Servant Passage" locked="false"/>
+            <maid name="Cam" description="a servant sweeping the steps, humming a half-remembered tune." cleaning="true"/>
+            <item name="Wooden Bucket" description="a dented wooden bucket with a frayed rope handle." weight="3" carryable="true" hidden="false"/>
+            <item name="Hand Broom" description="a short-handled broom worn down to a stub." weight="2" carryable="true" hidden="false"/>
+        </room>
+        <!--  Kitchen Level  -->
+        <room name="Kitchen" description="a hot, clamorous kitchen of copper pots, hanging herbs, and a stew that is never quite finished">
+            <door name="Kitchen Door" direction="east" other_room="Servant Stairs Down" locked="false"/>
+            <door name="Kitchen Stores Door" direction="west" other_room="Kitchen Stores" locked="false"/>
+            <door name="Laundry Door" direction="north" other_room="Laundry" locked="false"/>
+            <maid name="Bo" description="the cook, stirring an enormous pot of stew and tasting it every few seconds." cleaning="true"/>
+            <maid name="Oliver" description="a kitchen helper scrubbing a mountain of pots." cleaning="true"/>
+            <item name="Iron Stove" description="a massive iron stove glowing red along its seams." weight="1000" carryable="false" hidden="false"/>
+            <item name="Butcher Block" description="a scarred slab of oak with a cleaver stuck in it." weight="200" carryable="false" hidden="false"/>
+            <item name="Copper Pot" description="a large copper pot, blackened on the bottom." weight="6" carryable="true" hidden="false"/>
+            <item name="Rolling Pin" description="a heavy wooden rolling pin dusted with flour." weight="2" carryable="true" hidden="false"/>
+        </room>
+        <room name="Laundry" description="a steamy room of washtubs and lines of dripping linen">
+            <door name="Laundry Door" direction="south" other_room="Kitchen" locked="false"/>
+            <door name="Linen Closet Door" direction="east" other_room="Linen Closet" locked="false"/>
+            <door name="Bake House Door" direction="west" other_room="Bake House" locked="false"/>
+            <maid name="Kai" description="a servant scrubbing a bedsheet over a washboard." cleaning="true"/>
+            <maid name="Wynn" description="a servant sitting on an upturned bucket, taking a well-earned break." cleaning="false"/>
+            <item name="Washtub" description="a big wooden tub of grey, soapy water." weight="40" carryable="false" hidden="false"/>
+            <item name="Clothesline" description="a sagging line of dripping linens strung across the room." weight="20" carryable="false" hidden="false"/>
+            <item name="Laundry Basket" description="a wicker basket heaped with dirty laundry." weight="20" carryable="true" hidden="false">
+                <item name="Silver Locket" description="a small silver locket, accidentally laundered." weight="1" carryable="true" hidden="true"/>
+                <item name="Dirty Apron" description="a stained apron that smells strongly of onions." weight="1" carryable="true" hidden="true"/>
+            </item>
+        </room>
+        <room name="Linen Closet" description="a narrow closet stacked floor to ceiling with sheets, towels, and spare uniforms">
+            <door name="Linen Closet Door" direction="west" other_room="Laundry" locked="false"/>
+            <item name="Spare Servant Uniform" description="a plain grey servant's uniform folded on a shelf. It would pass for household staff at a glance." weight="2" carryable="true" hidden="false"/>
+            <item name="Folded Bedsheet" description="a crisp white bedsheet, smelling of sunshine." weight="2" carryable="true" hidden="false">
+                <key name="Lady's Door Key" description="A small emerald key." door="Lady's Door" weight="0" carryable="true" hidden="true"/>
+            </item>
+            <item name="Lavender Sachet" description="a little cloth sachet that keeps the moths away." weight="1" carryable="true" hidden="false"/>
+        </room>
+        <room name="Bake House" description="a warm, flour-dusted room where the castle's bread is baked long before dawn">
+            <door name="Bake House Door" direction="east" other_room="Laundry" locked="false"/>
+            <door name="Pantry Door" direction="south" other_room="Pantry" locked="false"/>
+            <item name="Brick Oven" description="a domed brick oven radiating a wall of heat." weight="10000" carryable="false" hidden="false"/>
+            <item name="Flour Sacks" description="a pile of heavy flour sacks leaking a fine white dust." weight="300" carryable="false" hidden="false"/>
+            <item name="Loaf of Bread" description="a warm loaf with a golden crust." weight="1" carryable="true" hidden="false"/>
+            <item name="Wooden Peel" description="a long wooden paddle for sliding loaves in and out of the oven." weight="3" carryable="true" hidden="false"/>
+        </room>
+        <room name="Pantry" description="a cool, shelf-lined room of preserves, cheeses, and honey">
+            <door name="Pantry Door" direction="north" other_room="Bake House" locked="false"/>
+            <door name="Stores Door" direction="south" other_room="Kitchen Stores" locked="false"/>
+            <maid name="Gideon" description="a servant counting jars and crocks, muttering totals under their breath." cleaning="true"/>
+            <item name="Preserve Shelves" description="shelves of jars filled with jams, pickles, and things best left unidentified." weight="500" carryable="false" hidden="false"/>
+            <item name="Wheel of Cheese" description="a hefty wheel of sharp cheese with a waxy rind." weight="5" carryable="true" hidden="false"/>
+            <item name="Jar of Honey" description="a golden jar of honey with a wooden dipper." weight="2" carryable="true" hidden="false"/>
+        </room>
+        <room name="Kitchen Stores" description="a low storeroom of crates, salt barrels, and smoked meats">
+            <door name="Stores Door" direction="north" other_room="Pantry" locked="false"/>
+            <door name="Kitchen Stores Door" direction="east" other_room="Kitchen" locked="false"/>
+            <maid name="Dev" description="a servant hauling sacks and ticking items off a long list." cleaning="true"/>
+            <item name="Stack of Crates" description="a wobbly stack of crates stamped with merchants' marks." weight="300" carryable="false" hidden="false"/>
+            <item name="Salt Barrel" description="a barrel packed to the brim with coarse grey salt." weight="400" carryable="false" hidden="false"/>
+            <item name="Smoked Ham" description="a big smoked ham hanging from a ceiling hook." weight="8" carryable="true" hidden="false"/>
+        </room>
+        <!--  Second Level ! -->
+        <room name="Maid Bunk Quarters" description="long bunk room where the maids sleep">
+            <door name="Maid Bunk Quarters Door" direction="east" other_room="Servant Room" locked="true"/>
+            <item name="Servants' Bunk Beds" description="a long row of narrow bunks, each with a tiny shelf for personal things." weight="300" carryable="false" hidden="false"/>
+            <item name="Servant Trunk" description="a battered trunk with a faded ribbon tied to the handle." weight="60" carryable="false" hidden="false">
+                <item name="Worn Letter" description="a much-folded letter, soft as cloth from rereading." weight="0" carryable="true" hidden="true"/>
+            </item>
+        </room>
+        <room name="Man Servant Bunk Quarters" description="crowded bunk room for the castle's manservants">
+            <door name="Man Servant Bunk Quarters Door" direction="north" other_room="Servant Room" locked="true"/>
+            <maid name="Toby" description="a servant straightening rumpled blankets and stacking boots by the door." cleaning="true"/>
+            <item name="Crowded Bunks" description="tightly packed bunks with barely room to squeeze between them." weight="300" carryable="false" hidden="false"/>
+            <item name="Servants' Boot Rack" description="a rack of scuffed work boots, each pair marked with chalk." weight="20" carryable="false" hidden="false"/>
+            <item name="Tin Whistle" description="a dented tin whistle that plays only one note." weight="1" carryable="true" hidden="false"/>
+        </room>
+        <room name="Servant Room" description="a small room between the servants' bunk rooms">
+            <door name="Servant Hall Door" direction="north" other_room="Servant Hall" locked="false"/>
+            <door name="Man Servant Bunk Quarters Door" direction="south" other_room="Man Servant Bunk Quarters" locked="true"/>
+            <door name="Maid Bunk Quarters Door" direction="west" other_room="Maid Bunk Quarters" locked="true"/>
+            <maid name="Sky" description="a servant darning a sock by the window." cleaning="true"/>
+            <item name="Mending Table" description="a small table covered in scraps of cloth and spools of thread." weight="40" carryable="false" hidden="false"/>
+            <item name="Sewing Basket" description="a basket of needles, buttons, and tangled thread." weight="2" carryable="true" hidden="false">
+                <item name="Silver Thimble" description="a small silver thimble engraved with a single initial." weight="1" carryable="true" hidden="true"/>
+            </item>
+        </room>
+        <room name="Servant Hall" description="a plain hall where the servants gather">
+            <door name="Parlor Door" direction="east" other_room="Parlor" locked="false"/>
+            <door name="Servant Hall Door" direction="south" other_room="Servant Room" locked="false"/>
+            <door name="Upper Floor Servant Door" direction="west" other_room="Servant Stairs Up" locked="false"/>
+            <maid name="Pat" description="a servant eating a late supper at the long table." cleaning="false"/>
+            <item name="Long Plank Table" description="a scarred plank table that seats thirty with a squeeze." weight="400" carryable="false" hidden="false"/>
+            <item name="Wooden Benches" description="plain wooden benches polished smooth by years of use." weight="150" carryable="false" hidden="false"/>
+            <item name="Servants' Hearth" description="a modest fireplace with a pot of something simmering." weight="1000" carryable="false" hidden="false">
+                <item name="Iron Poker" description="a sooty iron poker with a hooked tip." weight="4" carryable="true" hidden="true"/>
+            </item>
+        </room>
+        <room name="Parlor" description="a large sitting room for receiving guests">
+            <door name="Upper Floor Door" direction="east" other_room="Grand Staircase" locked="false"/>
+            <door name="Study Door" direction="south" other_room="Study" locked="false"/>
+            <door name="Parlor Door" direction="west" other_room="Servant Hall" locked="false"/>
+            <maid name="Marlowe" description="a servant dusting the harpsichord with painstaking care." cleaning="true"/>
+            <item name="Velvet Settee" description="a plush green settee that nobody is ever supposed to sit on." weight="120" carryable="false" hidden="false"/>
+            <item name="Grand Harpsichord" description="a painted harpsichord with several yellowed keys." weight="400" carryable="false" hidden="false"/>
+            <item name="Marble Fireplace" description="a carved marble fireplace big enough to roast a pig." weight="2000" carryable="false" hidden="false"/>
+            <item name="Crystal Decanter" description="a cut-glass decanter with a little amber liquid left at the bottom." weight="3" carryable="true" hidden="false"/>
+            <item name="Grand Loom" description="a massive wooden weaving loom strung with silver and gold threads" weight="800" carryable="false" hidden="false">
+                <item name="Golden Needle" description="a slender needle fashioned from solid gold" weight="1" carryable="true" hidden="true"/>
+            </item>
+        </room>
+        <room name="Study" description="a book-lined study with a card table and a massive obsidian desk, where the master handles private business">
+            <door name="Study Door" direction="north" other_room="Parlor" locked="false"/>
+            <door name="Master's Door" direction="south" other_room="Master's Bedroom" locked="true"/>
+            <door name="Hall Door" direction="east" other_room="Hall" locked="false"/>
+            <maid name="Lee" description="a servant plumping cushions on the settee." cleaning="true"/>
+            <item name="Card Table" description="a green-topped card table with a few abandoned hands of cards still on it." weight="60" carryable="false" hidden="false"/>
+            <item name="Ivory Chess Set" description="a delicate chess set with pieces carved from ivory and ebony." weight="4" carryable="true" hidden="false"/>
+            <item name="Tall Bookcase" description="a glass-fronted bookcase filled with bound volumes nobody has opened." weight="150" carryable="false" hidden="false"/>
+            <item name="Obsidian Desk" description="a massive desk crafted from solid obsidian stone" weight="450" carryable="false" hidden="false">
+                <item name="Writing Desk" description="a wooden cabinet that opens to reveal writing materials" weight="10" carryable="false" hidden="true">
+                    <item name="Emerald Seal Ring" description="the king's signet ring bearing an emerald emblem" weight="1" carryable="true" hidden="true"/>
+                    <item name="Skeletal Pen" description="a pen made from bone" carryable="true" weight="1" hidden="true"/>
+                    <item name="Letters" description="a stack of letters, opened" carryable="true" weight="1" hidden="true">
+                        <item name="Emerald Ring" description="a small ring with a shiny emerald stone" carryable="true" weight="1" hidden="true"/>
+                    </item>
+                </item>
+            </item>
+        </room>
+        <room name="Master's Bedroom" description="the king's private bedroom">
+            <door name="Master's Bedroom Door" direction="east" other_room="Passage" locked="true"/>
+            <door name="Master's Door" direction="north" other_room="Study" locked="true"/>
+            <maid name="Tamsin" description="a servant smoothing the bedspread and fluffing the pillows." cleaning="true"/>
+            <item name="Four-Poster Bed" description="an enormous four-poster bed hung with heavy velvet curtains." weight="500" carryable="false" hidden="false">
+                <item name="Down Pillow" description="a plump pillow stuffed with the softest goose down. One seam looks recently re-stitched." weight="2" carryable="true" hidden="true">
+                    <key name="Exit Key" description="A large brass key, polished and heavy, stamped with a tiny castle gate." door="Main Exit Door" weight="0" carryable="true" hidden="true"/>
+                </item>
+            </item>
+            <item name="Carved Wardrobe" description="a tall wardrobe carved with hunting scenes." weight="200" carryable="false" hidden="false"/>
+            <item name="Gilded Mirror" description="a mirror in a gold frame, slightly tarnished at the edges." weight="40" carryable="false" hidden="false"/>
+        </room>
+        <room name="Closet" description="a small closet off the passage">
+            <door name="Closet Door" direction="north" other_room="Passage" locked="false"/>
+            <item name="Coat Rack" description="a wooden coat rack bent under a pile of heavy winter coats." weight="30" carryable="false" hidden="false"/>
+            <item name="Fur-Lined Cloak" description="a thick, warm cloak lined with soft grey fur." weight="4" carryable="true" hidden="false"/>
+            <item name="Hat Box" description="a round hat box tied with a ribbon." weight="2" carryable="true" hidden="false"/>
+        </room>
+        <room name="Passage" description="a narrow passage linking the private rooms">
+            <door name="Bath Passage Door" direction="north" other_room="Bath" locked="true"/>
+            <door name="Lady's Apartment Door" direction="east" other_room="Lady's Apartment" locked="false"/>
+            <door name="Closet Door" direction="south" other_room="Closet" locked="false"/>
+            <door name="Master's Bedroom Door" direction="west" other_room="Master's Bedroom" locked="true"/>
+            <guard name="Nico" description="a guard posted outside the private rooms, trying very hard to look alert." sleeping="false"/>
+            <item name="Runner Rug" description="a long, narrow rug worn thin down the middle." weight="30" carryable="false" hidden="false"/>
+            <item name="Wall Sconce" description="a brass sconce with a candle that never seems to go out." weight="10" carryable="false" hidden="false"/>
+            <item name="Narrow Side Table" description="a narrow table with one drawer that does not quite close." weight="40" carryable="false" hidden="false">
+                <item name="Candle Snuffer" description="a small brass candle snuffer shaped like a bell." weight="1" carryable="true" hidden="true"/>
+            </item>
+        </room>
+        <room name="Bath" description="a bathing room">
+            <door name="Bath Door" direction="north" other_room="Hall" locked="false"/>
+            <door name="Bath Passage Door" direction="south" other_room="Passage" locked="true"/>
+            <maid name="Lane" description="a servant scrubbing the copper tub until it shines." cleaning="true"/>
+            <item name="Copper Tub" description="a deep copper tub on clawed feet." weight="300" carryable="false" hidden="false"/>
+            <item name="Cake of Soap" description="a cake of soap scented with rosemary." weight="1" carryable="true" hidden="false"/>
+            <item name="Stack of Towels" description="a stack of thick, fluffy towels." weight="3" carryable="true" hidden="false"/>
+        </room>
+        <room name="Hall" description="a central hall on the second level">
+            <door name="Lady's Sitting Room Door" direction="east" other_room="Lady's Sitting Room" locked="false"/>
+            <door name="Bath Door" direction="south" other_room="Bath" locked="false"/>
+            <door name="Hall Door" direction="west" other_room="Study" locked="false"/>
+            <maid name="Mika" description="a servant polishing the brass face of the grandfather clock." cleaning="true"/>
+            <item name="Grandfather Clock" description="a towering clock that ticks a little louder than is comfortable." weight="400" carryable="false" hidden="false"/>
+            <item name="Long Wool Rug" description="a long woolen rug woven in blue and gold." weight="60" carryable="false" hidden="false"/>
+            <item name="Console Table" description="a slender table beneath a mirror." weight="80" carryable="false" hidden="false">
+                <item name="Brass Pin" description="a small brass pin with a tiny green stone." weight="1" carryable="true" hidden="true"/>
+            </item>
+        </room>
+        <room name="Lady's Apartment" description="the lady's private apartment">
+            <door name="Lady's Apartment Door" direction="west" other_room="Passage" locked="false"/>
+            <door name="Lady's Door" direction="north" other_room="Lady's Sitting Room" locked="true"/>
+            <maid name="Jordan" description="a servant arranging fresh flowers in a vase by the window." cleaning="true"/>
+            <item name="Dressing Table" description="a dressing table crowded with combs, brushes, and little bottles." weight="90" carryable="false" hidden="false">
+                <item name="Small Tin" description="a little tin for keeping little things in." weight="2" carryable="false" hidden="false">
+                    <key name="Master's Door Key" description="A small gold key with a heart emblazened upon it." door="Master's Door" weight="0" carryable="true" hidden="true"/>
+                </item>
+            </item>
+            <item name="Painted Folding Screen" description="a folding screen painted with cranes in flight." weight="40" carryable="false" hidden="false"/>
+            <item name="Jewelry Box" description="a small enameled box with a tiny lock that is no longer locked." weight="3" carryable="true" hidden="false">
+                <item name="Pearl Necklace" description="a string of lustrous pearls that glimmers in the light." weight="1" carryable="true" hidden="true"/>
+                <item name="Jeweled Tiara" description="a delicate tiara set with sapphire and pearl clusters" weight="2" carryable="true" hidden="true"/>
+            </item>
+        </room>
+        <room name="Lady's Sitting Room" description="a sitting room for the lady of the castle">
+            <door name="Lady's Sitting Room Door" direction="west" other_room="Hall" locked="false"/>
+            <door name="Lady's Door" direction="south" other_room="Lady's Apartment" locked="true"/>
+            <maid name="Robin" description="a servant setting out tea and tiny sandwiches." cleaning="true"/>
+            <item name="Tea Table" description="a low table set with a silver tea service and delicate cups." weight="80" carryable="false" hidden="false">
+                <item name="Note to Servants" description="A note reading: Please check the laundry before bringing it downstairs! One of my keys has gone missing, it's probably in the linen closet by now!" weight="1" carryable="true" hidden="false"/>
+            </item>
+            <item name="Embroidery Hoop" description="a hoop holding an unfinished embroidery of a rose." weight="1" carryable="true" hidden="false"/>
+            <item name="Lady's Writing Desk" description="a slender writing desk with a secret drawer." weight="70" carryable="false" hidden="false">
+                <item name="Perfumed Letter" description="a letter sealed with pink wax and a faint smell of violets." weight="0" carryable="true" hidden="true"/>
+            </item>
+        </room>
+        <!--  Third Level ! -->
+        <room name="Library" description="a large room lined with books">
+            <door name="School Room Door" direction="north" other_room="School Room" locked="false"/>
+            <door name="Library Door" direction="east" other_room="Drawing Room" locked="false"/>
+            <maid name="Maple" description="a servant dusting the highest shelves from a wobbly ladder." cleaning="true"/>
+            <item name="Towering Bookcase" description="a bookcase so tall it needs a ladder to reach the top shelf." weight="600" carryable="false" hidden="false"/>
+            <item name="Reading Ladder" description="a rolling wooden ladder on a brass rail." weight="30" carryable="false" hidden="false"/>
+            <item name="Dusty Tome" description="a huge leather-bound history of the realm that smells of old paper." weight="3" carryable="true" hidden="false">
+                <item name="Castle Floor Plan" description="a folded sheet of paper with a hand-drawn map of the castle." weight="0" carryable="true" hidden="true"/>
+            </item>
+            <item name="Ancestral Portrait" description="a massive painting of King Wyvern I framed in heavy gilded wood" weight="80" carryable="false" hidden="false">
+                <item name="Secret Journal" description="a leather diary containing royal palace secrets" weight="2" carryable="true" hidden="true">
+                    <item name="Skeleton Key" description="a rustic brass key" weight="3" carryable="true" hidden="true"/>
+                </item>
+            </item>
+        </room>
+        <room name="School Room" description="a room for lessons">
+            <door name="School Room Passage Door" direction="east" other_room="Servant Passage" locked="true"/>
+            <door name="School Room Door" direction="south" other_room="Library" locked="false"/>
+            <item name="Slate Board" description="a slate board covered in half-erased sums." weight="30" carryable="false" hidden="false"/>
+            <item name="School Desks" description="a row of small, ink-stained desks." weight="150" carryable="false" hidden="false">
+                <key name="Master's Bedroom Key" description="A small gold key." door="Master's Bedroom Door" weight="0" carryable="true" hidden="true"/>
+            </item>
+            <item name="Brass Globe" description="a brass globe of the known world, with a few blank patches." weight="6" carryable="true" hidden="false"/>
+            <item name="Box of Chalk" description="a box of chalk, mostly in stubs." weight="1" carryable="true" hidden="false"/>
+            <item name="Great Brass Telescope" description="a precision brass telescope aimed at the celestial heavens" weight="350" carryable="false" hidden="false"/>
+            <item name="Astrolabe" description="an intricate brass star-tracking instrument" weight="15" carryable="true" hidden="true">
+                <item name="Star Prism" description="a glowing crystal prism that refracts starlight" weight="1" carryable="true" hidden="true"/>
+            </item>
+        </room>
+        <room name="Servant Passage" description="a long passage used by servants">
+            <door name="Servant's Bath Door" direction="east" other_room="Servant's Bath" locked="false"/>
+            <door name="School Room Passage Door" direction="west" other_room="School Room" locked="true"/>
+            <door name="Servant's Top Door" direction="north" other_room="Servant Stairs Up" locked="false"/>
+            <maid name="Quill" description="a servant wheeling a squeaky cart of cleaning supplies." cleaning="true"/>
+            <item name="Cleaning Cart" description="a cart loaded with mops, rags, and polish." weight="80" carryable="false" hidden="false"/>
+            <item name="Mop and Bucket" description="a mop standing in a bucket of grey water." weight="8" carryable="true" hidden="false"/>
+        </room>
+        <room name="Servant's Bath" description="a basic bath">
+            <door name="Servant's Bath Door" direction="west" other_room="Servant Passage" locked="false"/>
+            <item name="Tin Tub" description="a plain tin tub, dented but serviceable." weight="80" carryable="false" hidden="false"/>
+            <item name="Washbasin" description="a chipped porcelain basin on a wooden stand." weight="30" carryable="false" hidden="false">
+                <key name="Schoolroom Key" description="A small iron key with a book stamped on one side." door="School Room Passage Door" weight="0" carryable="true" hidden="true"/>
+            </item>
+            <item name="Lye Soap" description="a harsh bar of lye soap that smells of cleanliness and regret." weight="1" carryable="true" hidden="false"/>
+        </room>
+        <room name="Upper Hall" description="the main hall of the third level">
+            <door name="North Bedroom Door" direction="north" other_room="North Bedroom" locked="false"/>
+            <door name="East Bedroom Door" direction="east" other_room="East Bedroom" locked="false"/>
+            <door name="Drawing Room Door" direction="south" other_room="Drawing Room" locked="false"/>
+            <door name="Upper Hall Door" direction="west" other_room="Grand Staircase" locked="false"/>
+            <guard name="Dax" description="a guard leaning on a spear near the stairs, gazing at the ceiling." sleeping="true"/>
+            <item name="Tall Mirror" description="a tall mirror that makes the hall look twice as long." weight="100" carryable="false" hidden="false"/>
+            <item name="Stag Head Mount" description="a mounted stag's head with a very surprised expression." weight="60" carryable="false" hidden="false"/>
+            <item name="Hallway Runner" description="a long runner carpet patterned with gold and crimson." weight="60" carryable="false" hidden="false"/>
+        </room>
+        <room name="Drawing Room" description="a room for relaxing and entertaining">
+            <door name="Drawing Room Door" direction="north" other_room="Upper Hall" locked="false"/>
+            <door name="South Bedroom Door" direction="east" other_room="South Bedroom" locked="false"/>
+            <door name="Library Door" direction="west" other_room="Library" locked="false"/>
+            <maid name="Sloane" description="a servant lighting the fire in the hearth." cleaning="true"/>
+            <item name="Stone Hearth" description="a wide stone hearth with a carved mantel." weight="2000" carryable="false" hidden="false"/>
+            <item name="Reading Chair" description="a deep leather chair with a permanent dent in the seat." weight="70" carryable="false" hidden="false"/>
+            <item name="Brass Telescope" description="a brass telescope pointed at the window." weight="5" carryable="true" hidden="false"/>
+            <item name="Backgammon Board" description="a backgammon board in inlaid walnut." weight="3" carryable="true" hidden="false"/>
+        </room>
+        <room name="South Bedroom" description="a bedroom on the south side">
+            <door name="South Bedroom Door" direction="west" other_room="Drawing Room" locked="false"/>
+            <guard name="Bran" description="a skinny youth passed out on a bed, catching a comfortable rest" sleeping="true"/>
+            <item name="South Guest Bed" description="a comfortable guest bed with a patchwork quilt." weight="300" carryable="false" hidden="false"/>
+            <item name="Walnut Wardrobe" description="a walnut wardrobe smelling of cedar." weight="200" carryable="false" hidden="false"/>
+            <item name="Bedside Candlestick" description="a brass candlestick with a half-burned candle." weight="2" carryable="true" hidden="false"/>
+        </room>
+        <room name="East Bedroom" description="a bedroom on the east side">
+            <door name="East Bedroom Door" direction="west" other_room="Upper Hall" locked="false"/>
+            <item name="East Guest Bed" description="a narrow bed with a plump feather mattress." weight="300" carryable="false" hidden="false"/>
+            <item name="Window Seat" description="a cushioned window seat with a view of the courtyard." weight="60" carryable="false" hidden="false">
+                <item name="Forgotten Diary" description="a small leather diary left under the cushion. The lock has been picked." weight="1" carryable="true" hidden="true"/>
+            </item>
+        </room>
+        <room name="North Bedroom" description="a bedroom on the north side">
+            <door name="North Bedroom Door" direction="south" other_room="Upper Hall" locked="false"/>
+            <maid name="Piper" description="a servant napping in the armchair when no one is looking." cleaning="false"/>
+            <item name="North Guest Bed" description="a grand bed with a faded canopy." weight="300" carryable="false" hidden="false"/>
+            <item name="Steamer Trunk" description="a large steamer trunk covered in travel stickers from places that no longer exist." weight="100" carryable="false" hidden="false"/>
+            <item name="Cold Armchair" description="a chilly armchair beside a fireplace that has not been lit in years." weight="50" carryable="false" hidden="false"/>
+        </room>
+</xml>
