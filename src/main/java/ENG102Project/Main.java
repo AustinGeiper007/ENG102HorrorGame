@@ -13,12 +13,14 @@ public class Main {
         System.out.println("1. Dungeon 1 (Short)");
         System.out.println("2. Dungeon 2 (Long)");
         System.out.println("3. AsyncDoorsDemo (The doors can disappear behind you)");
+        System.out.println("4. Overlook Hotel V1 (ENG 102 Horror themed project map)");
         System.out.println("Enter a file name or number from above: ");
         String selection = sc.nextLine().trim();
         String fileName = switch (selection) {
             case "1" -> "exDungeon1.xml";
             case "2" -> "exDungeon2.xml";
             case "3" -> "asyncDoorsDemo.xml";
+            case "4" -> "overlookHotelEsc.xml";
             default -> selection;
         };
         System.out.println("File name: " + fileName + "\n");
