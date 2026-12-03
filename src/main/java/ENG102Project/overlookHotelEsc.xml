@@ -1,0 +1,152 @@
+<xml version="1.0" encoding="UTF-8">
+    <room name="Lobby" description="the grand entrance hall of the Overlook Hotel. Snow taps against the tall windows. The front desk is unattended, although the brass bell has just rung.">
+        <player name="The Guest" description="a guest who remembers checking in, but cannot remember arriving at the hotel." />
+        <door direction="south" other_room="Exit" name="Main Entrance Doors" description="heavy oak doors leading out into the snow" locked="true" />
+        <door direction="east" other_room="Front Office" name="Lobby-Office Door" description="a half-open door behind the reception desk" locked="false" />
+        <door direction="west" other_room="Service Corridor" name="Lobby-Service Door" description="a plain service door with a scratched brass handle" locked="false" />
+        <door direction="north" other_room="Gold Room" name="Lobby-Gold Room Archway" description="a wide archway leading toward warm golden light" locked="false" />
+        <item name="Bellman's Cart" description="a brass luggage cart with a single suitcase on it. The suitcase is tagged for a guest who checked in tomorrow." weight="80" carryable="false" hidden="false">
+            <item name="Guest Register" description="the open register lists every guest currently in the hotel. Your name appears on a line dated 1970." weight="2" carryable="true" hidden="false" />
+        </item>
+        <item name="Brass Service Bell" description="a small bell on the front desk. When touched, it rings somewhere far above you." weight="1" carryable="true" hidden="false" />
+        <item name="Folded Newspaper" description="a yellowed clipping about a winter caretaker who disappeared during a blizzard. The date is smudged beyond recognition." weight="1" carryable="true" hidden="false" />
+    </room>
+    <room name="Exit" description="the snowbound world outside the Overlook. The air is painfully cold, the mountain road is empty, and the hotel lights watch from behind you.">
+        <door direction="north" other_room="Lobby" name="Main Entrance Doors" description="the heavy oak doors back into the hotel" locked="true" />
+    </room>
+    <room name="Front Office" description="a cramped office behind the reception desk. A desk lamp glows over the guest ledger, though the room was empty when you entered.">
+        <door direction="west" other_room="Lobby" name="Lobby-Office Door" description="the door back to the lobby" locked="false" />
+        <door direction="north" other_room="Elevator Landing" name="Office-Elevator Door" description="a narrow door beside the filing cabinets" locked="false" />
+        <guard name="Stuart Ullman" description="the hotel manager stands behind the desk, smiling without blinking. He insists that you have already checked out." sleeping="false" />
+        <item name="Key Cabinet" description="a locked-looking cabinet with a glass front. The glass is already cracked, and one hook is labeled ROOM 237." weight="25" carryable="false" hidden="false">
+            <key name="Room 237 Key" description="a brass key with a green plastic tag marked 237. It feels unpleasantly warm." weight="0" carryable="true" hidden="true">
+                <keyhole door="Room 237 Door" />
+            </key>
+        </item>
+        <item name="Hotel Ledger" description="a thick ledger filled with guest names. Several pages have been torn out, including the page with your signature." weight="5" carryable="true" hidden="false" />
+        <item name="Maintenance Schedule" description="a typed schedule warns that the boiler room door must remain locked. A handwritten note says the spare key was put in the pantry flour bin." weight="1" carryable="true" hidden="false" />
+    </room>
+    <room name="Service Corridor" description="a narrow service passage lined with pipes, laundry carts, and identical doors. The carpet pattern seems to continue farther than the building should allow.">
+        <door direction="east" other_room="Lobby" name="Lobby-Service Door" description="the service door back to the lobby" locked="false" />
+        <door direction="south" other_room="Kitchen" name="Service-Kitchen Door" description="a swinging kitchen door with a round porthole" locked="false" />
+        <item name="Housekeeping Cart" description="a steel cart stacked with folded towels and cleaning bottles. One wheel turns by itself." weight="65" carryable="false" hidden="false" />
+        <item name="Linen Bundle" description="a bundle of white sheets tied with twine. A dark red stain has soaked through the middle." weight="8" carryable="true" hidden="false" />
+    </room>
+    <room name="Kitchen" description="the Overlook kitchen. Pots hang in perfect rows, and a radio plays faint music despite having no power cord.">
+        <door direction="north" other_room="Service Corridor" name="Service-Kitchen Door" description="the swinging door back to the service corridor" locked="false" />
+        <door direction="east" other_room="Pantry" name="Kitchen-Pantry Door" description="a thick pantry door with a small viewing window" locked="false" />
+        <door direction="south" other_room="Boiler Stair" name="Kitchen-Boiler Stair Door" description="a metal door marked AUTHORIZED STAFF ONLY" locked="false" />
+        <guard name="Ghostface" description="a masked figure stands perfectly still beside the ovens, holding a kitchen knife pointed at the floor." sleeping="false" />
+        <item name="Chef's Knife" description="a large kitchen knife with a freshly polished blade." weight="2" carryable="true" hidden="false" />
+        <item name="Wall Telephone" description="a wall telephone with a cord cut cleanly through. It rings once when you look away." weight="5" carryable="false" hidden="false" />
+    </room>
+    <room name="Pantry" description="a cool pantry filled with shelves of canned food, flour, and supplies. Several labels bear dates that have not happened yet.">
+        <door direction="west" other_room="Kitchen" name="Kitchen-Pantry Door" description="the door back to the kitchen" locked="false" />
+        <door direction="north" other_room="Cold Storage" name="Pantry-Cold Storage Door" description="a heavy insulated door rimmed with frost" locked="false" />
+        <item name="Flour Bin" description="a large wooden bin full of flour. A shallow hollow has been pressed into the powder near the back." weight="45" carryable="false" hidden="false">
+            <key name="Boiler Room Key" description="a heavy iron key with a blackened bow. The tag reads BOILER." weight="0" carryable="true" hidden="true">
+                <keyhole door="Boiler Room Door" />
+            </key>
+        </item>
+        <item name="Canned Peaches" description="a dented can with a label showing a smiling family. The faces have been scratched away." weight="2" carryable="true" hidden="false" />
+    </room>
+    <room name="Cold Storage" description="a refrigerated room where hooks hang from the ceiling. A thin layer of frost covers the inside of the door, spelling out the word REDRUM.">
+        <door direction="south" other_room="Pantry" name="Pantry-Cold Storage Door" description="the frosted door back to the pantry" locked="false" />
+        <guard name="Michael Myers" description="a silent man in a pale mask stands among the hanging meat hooks. Frost gathers on his coveralls." sleeping="false" />
+        <item name="Hanging Meat Hooks" description="a row of steel hooks suspended from the ceiling. One hook swings even though the air is still." weight="30" carryable="false" hidden="false" />
+        <item name="Frosted Window" description="a small square window covered in ice. Scratched into the frost are the words THEY ARE STILL HERE." weight="8" carryable="false" hidden="false" />
+    </room>
+    <room name="Boiler Stair" description="a steep metal stairwell descending toward the hotel's boiler system. The pipes thump like a slow heartbeat.">
+        <door direction="north" other_room="Kitchen" name="Kitchen-Boiler Stair Door" description="the metal door back to the kitchen" locked="false" />
+        <door direction="east" other_room="Boiler Room" name="Boiler Room Door" description="a reinforced door with a heavy keyhole" locked="true" />
+        <item name="Pressure Gauge" description="a trembling gauge whose needle rises and falls in time with a distant knocking." weight="4" carryable="false" hidden="false" />
+    </room>
+    <room name="Boiler Room" description="a hot, low-ceilinged chamber full of pipes and gauges. The pressure needle trembles in the red, though the boiler appears recently serviced.">
+        <door direction="west" other_room="Boiler Stair" name="Boiler Room Door" description="the reinforced door back to the stairwell" locked="true" />
+        <guard name="Freddy Krueger" description="a burned man in a striped sweater leans against the boiler, the metal blades on his glove ticking against a pipe." sleeping="false" />
+        <item name="Maintenance Log" description="the log records repeated pressure failures. The final entry says: If the front doors are sealed, the key is in the bathroom of 237. Do not enter alone." weight="1" carryable="true" hidden="false" />
+        <item name="Wrench" description="a heavy wrench with fresh dents along its jaw." weight="3" carryable="true" hidden="false" />
+    </room>
+    <room name="Gold Room" description="a lavish ballroom washed in amber light. A polished bar stretches along one wall, and the room smells of old perfume and spilled whiskey.">
+        <door direction="south" other_room="Lobby" name="Lobby-Gold Room Archway" description="the grand archway back to the lobby" locked="false" />
+        <door direction="east" other_room="Ballroom" name="Gold Room-Ballroom Door" description="double doors opening onto the dance floor" locked="false" />
+        <door direction="north" other_room="Red Hall" name="Gold Room-Red Hall Door" description="a doorway opening onto a long red-carpeted hall" locked="false" />
+        <guard name="Lloyd" description="the bartender polishes a glass that is already spotless. He calls you by a name you have never used." sleeping="false" />
+        <item name="Empty Whiskey Glass" description="a clean glass with a single red lipstick mark on the rim. It is still cold." weight="1" carryable="true" hidden="false" />
+        <item name="Long Bar" description="a polished bar lined with bottles. The mirror behind it reflects a crowded party that is not in the room." weight="120" carryable="false" hidden="false" />
+    </room>
+    <room name="Ballroom" description="a vast dance hall with a polished floor. A bandstand waits beneath a balcony, and the chairs are arranged for a party no one remembers attending.">
+        <door direction="west" other_room="Gold Room" name="Gold Room-Ballroom Door" description="the double doors back to the Gold Room" locked="false" />
+        <door direction="north" other_room="Colorado Lounge" name="Ballroom-Colorado Lounge Door" description="a set of dark wooden doors beneath the balcony" locked="false" />
+        <item name="Grand Piano" description="a black grand piano with its lid open. One key depresses slowly without being touched." weight="300" carryable="false" hidden="false" />
+        <item name="Dance Card" description="a small card listing the names of couples who attended a New Year's Eve party. The last line reads YOUR NAME - 12:00." weight="1" carryable="true" hidden="false" />
+    </room>
+    <room name="Colorado Lounge" description="a comfortable lounge with a fireplace and broad windows facing the mountains. A typewriter sits on a table, its paper covered in the same sentence.">
+        <door direction="south" other_room="Ballroom" name="Ballroom-Colorado Lounge Door" description="the ballroom doors beneath the fireplace mantel" locked="false" />
+        <door direction="east" other_room="Suite 3" name="Colorado Lounge-Suite 3 Door" description="a quiet guest-room door with a brass number plate" locked="false" />
+        <guard name="Delbert Grady" description="a formal waiter in an immaculate jacket stands beside the fireplace and quietly asks you to correct your behavior." sleeping="false" />
+        <item name="Typewriter" description="a typewriter with a sheet of paper loaded. Every line reads: ALL WORK AND NO PLAY MAKES JACK A DULL BOY." weight="18" carryable="false" hidden="false" />
+        <item name="Fireplace Poker" description="a black iron poker lying beside the cold fireplace." weight="4" carryable="true" hidden="false" />
+    </room>
+    <room name="Suite 3" description="a pleasant guest suite with floral wallpaper and a neatly made bed. The welcome card on the pillow is addressed to you, but bears a date from decades ago.">
+        <door direction="west" other_room="Colorado Lounge" name="Colorado Lounge-Suite 3 Door" description="the door back to the lounge" locked="false" />
+        <door direction="south" other_room="Room 237 Hall" name="Suite 3-Room 237 Hall Door" description="a narrow door hidden behind a decorative screen" locked="false" />
+        <item name="Welcome Basket" description="a basket of untouched fruit and wrapped chocolates. The card says WELCOME BACK." weight="8" carryable="true" hidden="false" />
+        <item name="Wardrobe Mirror" description="a narrow mirror that reflects the room accurately, except that the bed is occupied by someone standing perfectly still." weight="20" carryable="false" hidden="false" />
+    </room>
+    <room name="Red Hall" description="a long red-carpeted hallway. At the far end, two little girls stand perfectly still beside a tricycle. The lights buzz overhead.">
+        <door direction="south" other_room="Gold Room" name="Gold Room-Red Hall Door" description="the doorway back to the Gold Room" locked="false" />
+        <door direction="south" other_room="Red Hall - 2:17 AM" name="Red Hall-2:17 AM Door" description="a stretch of hallway that seems to continue behind the wall" locked="false" />
+        <guard name="The Grady Twins" description="two little girls in matching blue dresses stand hand in hand at the end of the carpet. Their heads turn at exactly the same moment." sleeping="false" />
+        <item name="Red Runner Carpet" description="a long red carpet with two parallel tracks pressed into its pile, as if a tricycle has passed over it." weight="100" carryable="false" hidden="false" />
+        <item name="Twin Portrait" description="a framed photograph of two girls in blue dresses. Their eyes seem to have shifted toward the doorway." weight="5" carryable="false" hidden="false" />
+    </room>
+    <room name="Red Hall - 2:17 AM" description="the same red hallway, but the carpet is damp and the lights are dimmer. The two girls are gone. A door you do not remember seeing stands at the far end.">
+        <door direction="north" other_room="Red Hall" name="Red Hall-2:17 AM Door" description="the doorway back to the first red hall" locked="false" />
+        <door direction="north" other_room="West Wing Corridor" name="2:17 AM-West Wing Door" description="a doorway at the end of the hall, where there was only wallpaper before" locked="false" />
+        <guard name="The Grady Twins" description="the same two girls sit cross-legged on the carpet, whispering the same sentence in opposite voices." sleeping="false" />
+        <item name="Red Runner Carpet - Damp" description="the same red carpet, but damp and cold. The two parallel tracks end abruptly at the wall." weight="100" carryable="false" hidden="false" />
+        <item name="Twin Portrait - Empty" description="the same framed photograph. The girls are gone, but two small handprints remain on the glass." weight="5" carryable="false" hidden="false" />
+    </room>
+    <room name="West Wing Corridor" description="a long corridor lined with guest-room doors. The wallpaper repeats every few steps, including the same small tear and the same dark stain.">
+        <door direction="east" other_room="Elevator Landing" name="Elevator-West Wing Door" description="the passage back to the elevator" locked="false" />
+        <door direction="south" other_room="Red Hall - 2:17 AM" name="2:17 AM-West Wing Door" description="the doorway back to the red hall at 2:17 AM" locked="false" />
+        <door direction="south" other_room="West Wing Corridor - No Windows" name="West Wing-No Windows Door" description="a doorway that appears between two identical guest-room doors" locked="false" />
+        <guard name="Jack Torrance" description="a hotel caretaker grips an unlit cigarette and stares at you as if you have interrupted an important appointment." sleeping="false" />
+        <item name="Landscape Painting" description="a painting of the hotel grounds in summer. A small figure stands in a window that should be empty." weight="7" carryable="false" hidden="false" />
+        <item name="Ice Machine" description="an old ice machine that hums softly. A fresh cube of ice sits in its empty tray." weight="45" carryable="false" hidden="false" />
+    </room>
+    <room name="West Wing Corridor - No Windows" description="an almost identical corridor, except the windows have become blank panels of wallpaper. The air is colder here, and the carpet is wet with melting snow.">
+        <door direction="north" other_room="West Wing Corridor" name="West Wing-No Windows Door" description="the doorway back to the corridor with windows" locked="false" />
+        <door direction="north" other_room="Room 237 Hall" name="No Windows-Room 237 Hall Door" description="a door at the end of the windowless corridor" locked="false" />
+        <guard name="The Shape" description="a tall figure in a blank white mask stands beneath a light that never stops flickering." sleeping="false" />
+        <item name="Landscape Painting - Snow" description="the same painting, now showing the hotel buried under snow. The small figure is standing outside the frame." weight="7" carryable="false" hidden="false" />
+        <item name="Blank Window Panel" description="a section of wallpaper shaped exactly like a window. It is colder than the surrounding wall." weight="15" carryable="false" hidden="false" />
+    </room>
+    <room name="Room 237 Hall" description="a short, quiet hallway outside Room 237. The air smells faintly of wet roses. A housekeeping cart stands with its wheels turned toward the wall.">
+        <door direction="north" other_room="Suite 3" name="Suite 3-Room 237 Hall Door" description="the door back toward Suite 3" locked="false" />
+        <door direction="east" other_room="Room 237" name="Room 237 Door" description="a green door with a tarnished number 237" locked="true" />
+        <door direction="south" other_room="West Wing Corridor - No Windows" name="No Windows-Room 237 Hall Door" description="the door back to the windowless corridor" locked="false" />
+        <guard name="The Woman from Room 237" description="a pale woman with wet hair stands beside the housekeeping cart. Water drips from her sleeves onto the carpet." sleeping="false" />
+        <item name="Housekeeping Cart" description="a cart with neatly folded towels. Every towel is soaked through, but none leaves a puddle." weight="60" carryable="false" hidden="false" />
+        <item name="Room Service Tray" description="a silver tray holding a covered dish. Beneath the cover is a hotel key tag bearing your name." weight="3" carryable="true" hidden="false" />
+    </room>
+    <room name="Room 237" description="a large guest room with green wallpaper and a bathroom door left ajar. The silence is so complete that you can hear water dripping somewhere behind the walls.">
+        <door direction="west" other_room="Room 237 Hall" name="Room 237 Door" description="the green door back to the hallway" locked="true" />
+        <item name="Bathtub" description="an old white bathtub filled with cloudy water. The water is warm, although the room is freezing." weight="200" carryable="false" hidden="false">
+            <item name="Bath Mat" description="a heavy bath mat folded over the edge of the tub. Something hard presses against its underside." weight="4" carryable="true" hidden="false">
+                <key name="Main Entrance Key" description="a large brass key with a red tag marked FRONT ENTRANCE. It is wet and icy cold." weight="0" carryable="true" hidden="true">
+                    <keyhole door="Main Entrance Doors" />
+                </key>
+            </item>
+        </item>
+        <item name="Green Bathroom Mirror" description="a spotted mirror above the sink. In its reflection, the bathroom door is closed and someone is standing behind you." weight="15" carryable="false" hidden="false" />
+        <item name="Hotel Soap" description="a small hotel soap wrapped in paper. The wrapper reads REDRUM when held up to the mirror." weight="1" carryable="true" hidden="false" />
+    </room>
+    <room name="Elevator Landing" description="a small landing with brass elevator doors. The indicator shows a floor number that does not exist on the hotel's directory.">
+        <door direction="south" other_room="Front Office" name="Office-Elevator Door" description="the office door beside the elevator" locked="false" />
+        <door direction="west" other_room="West Wing Corridor" name="Elevator-West Wing Door" description="a narrow passage beside the elevator shaft" locked="false" />
+        <item name="Elevator Call Button" description="a brass call button that is warm to the touch. It glows even when the elevator is nowhere nearby." weight="1" carryable="false" hidden="false" />
+        <item name="Floor Directory" description="a metal directory listing floors 1 through 4. Someone has scratched a fifth floor into the plate." weight="3" carryable="false" hidden="false" />
+    </room>
+</xml>
