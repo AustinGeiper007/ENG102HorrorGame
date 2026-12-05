@@ -80,7 +80,7 @@
                 <configuration>
                     <archive>
                         <manifest>
-                            <mainClass>myTextGame.Main</mainClass>
+                            <mainClass>ENG102Project.Main</mainClass>
                         </manifest>
                     </archive>
                 </configuration>
